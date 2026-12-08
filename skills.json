@@ -29975,30 +29975,30 @@
   ]
  },
  {
-  "name": "run",
-  "description": "One-shot lifecycle command that chains init → baseline → spawn → eval → merge in a single invocation. Use when the user runs /hub:run or asks to execute a full AgentHub competition end-to-end.",
+  "name": "hub-run",
+  "description": "Use for /hub-run, or to run a whole AgentHub competition end to end: init, baseline, spawn, eval and merge.",
   "repo": "alirezarezvani/claude-skills",
   "repo_stars": 28242,
-  "path": "engineering/agenthub/skills/run/SKILL.md",
-  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/run/SKILL.md",
+  "path": "engineering/agenthub/skills/hub-run/SKILL.md",
+  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-run/SKILL.md",
   "category": "productivity",
-  "when_to_use": "Use it when you want to runs /hub:run or asks to execute a full AgentHub competition end-to-end.",
+  "when_to_use": "Use it when /hub-run, or to run a whole AgentHub competition end to end: init, baseline, spawn, eval and merge.",
   "example_prompts": [
-   "Can you help me runs /hub:run or asks to execute a full AgentHub competition end-to-end?",
-   "Walk me through run step by step",
-   "What's the best way to approach run for my project?"
+   "I need help with /hub-run, or to run a whole AgentHub competition end to end",
+   "Walk me through hub run step by step",
+   "What's the best way to approach hub run for my project?"
   ],
   "keywords": [
+   "hub-run",
    "run",
-   "one-shot",
-   "lifecycle",
-   "command",
-   "chains",
+   "whole",
+   "agenthub",
+   "competition",
+   "end",
    "init",
    "baseline",
    "spawn",
-   "eval",
-   "merge"
+   "eval"
   ]
  },
  {
@@ -30110,30 +30110,28 @@
   ]
  },
  {
-  "name": "loop",
-  "description": "Start an autonomous experiment loop with user-selected interval (10min, 1h, daily, weekly, monthly). Uses CronCreate for scheduling. Use when the user runs /ar:loop or asks to run an autoresearch experiment continuously on a schedule.",
+  "name": "ar-loop",
+  "description": "Use for /ar-loop, or to run an autoresearch experiment on a schedule (10 min to monthly) with CronCreate.",
   "repo": "alirezarezvani/claude-skills",
   "repo_stars": 28242,
-  "path": "engineering/autoresearch-agent/skills/loop/SKILL.md",
-  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/loop/SKILL.md",
+  "path": "engineering/autoresearch-agent/skills/ar-loop/SKILL.md",
+  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-loop/SKILL.md",
   "category": "design",
-  "when_to_use": "Use it when you want to runs /ar:loop or asks to run an autoresearch experiment continuously on a schedule.",
+  "when_to_use": "Use it when /ar-loop, or to run an autoresearch experiment on a schedule with CronCreate.",
   "example_prompts": [
-   "Can you help me runs /ar:loop or asks to run an autoresearch experiment continuously?",
-   "Walk me through loop step by step",
-   "What's the best way to approach loop for my project?"
+   "I need help with /ar-loop, or to run an autoresearch experiment on a schedule",
+   "Walk me through ar loop step by step",
+   "What's the best way to approach ar loop for my project?"
   ],
   "keywords": [
-   "loop",
-   "start",
-   "autonomous",
+   "ar-loop",
+   "run",
+   "autoresearch",
    "experiment",
-   "user-selected",
-   "interval",
+   "schedule",
    "min",
-   "daily",
-   "weekly",
-   "monthly"
+   "monthly",
+   "croncreate"
   ]
  },
  {
@@ -30894,30 +30892,30 @@
   ]
  },
  {
-  "name": "skill-doctor",
-  "description": "Use when the user wants their agent setup graded from real conversation history, asks which installed skills are actually working, or wants evidence-backed skill edits — scores recent local Claude Code / Codex sessions against efficiency and code-quality rubrics, then drafts skill changes gated by a deterministic aggregator and renders one local shareable report.",
+  "name": "skill-retro",
+  "description": "Use when the user wants their skills graded from real session history, asks which installed skills actually work, or wants evidence-backed skill edits. Collects local sessions with collect_sessions.py, scores them against two rubrics and gates edits with score_aggregator.py.",
   "repo": "alirezarezvani/claude-skills",
   "repo_stars": 28242,
-  "path": "engineering/skill-doctor/skills/skill-doctor/SKILL.md",
-  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skill-doctor/skills/skill-doctor/SKILL.md",
+  "path": "engineering/skill-retro/skills/skill-retro/SKILL.md",
+  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skill-retro/skills/skill-retro/SKILL.md",
   "category": "writing",
-  "when_to_use": "Use it when you want to wants their agent setup graded from real conversation history, asks which installed skills are actually working.",
+  "when_to_use": "Use it when you want to wants their skills graded from real session history, asks which installed skills actually work.",
   "example_prompts": [
-   "Can you help me wants their agent setup graded from real conversation history, asks which?",
-   "Walk me through skill doctor step by step",
-   "What's the best way to approach skill doctor for my project?"
+   "Can you help me wants their skills graded from real session history, asks which installed?",
+   "Walk me through skill retro step by step",
+   "What's the best way to approach skill retro for my project?"
   ],
   "keywords": [
-   "skill-doctor",
+   "skill-retro",
    "wants",
    "their",
-   "agent",
-   "setup",
+   "skills",
    "graded",
    "real",
-   "conversation",
+   "session",
    "history",
-   "asks"
+   "asks",
+   "which"
   ]
  },
  {
@@ -35582,30 +35580,30 @@
   ]
  },
  {
-  "name": "deep-research",
-  "description": "Run a disciplined, multi-source research investigation for a high-stakes question or decision — fan-out web search across many channels, parallel sub-agents, source triangulation (each claim backed by ≥3 independent sources), an adversarial review pass, and every source saved to its own file with verbatim quotes for reuse. Use when a low-quality answer is expensive: strategy work, comparing N products/methods/markets, validating a hypothesis with external data, or mapping how a field works. NOT for quick fact-checks (answer directly), structured 12-dimension competitor scoring (use competitive-teardown), or fast topic overviews where the decision risk is low (use the research router instead).",
+  "name": "meta-research",
+  "description": "Use when a wrong answer is expensive: strategy research, comparing several products or markets, validating a hypothesis with outside data. Fans out searches and sub-agents, triangulates each claim across 3+ sources and saves every source with quotes. Quick facts: answer directly.",
   "repo": "alirezarezvani/claude-skills",
   "repo_stars": 28242,
-  "path": "research/deep-research/skills/deep-research/SKILL.md",
-  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/research/deep-research/skills/deep-research/SKILL.md",
+  "path": "research/meta-research/skills/meta-research/SKILL.md",
+  "url": "https://github.com/alirezarezvani/claude-skills/blob/main/research/meta-research/skills/meta-research/SKILL.md",
   "category": "marketing",
   "when_to_use": "Use it when you want thorough, well-sourced research on a topic, like a literature review or fact-check.",
   "example_prompts": [
-   "I need help with a low-quality answer is expensive: strategy work, comparing N products/methods/markets, validating",
-   "Walk me through deep research step by step",
-   "What's the best way to approach deep research for my project?"
+   "I need help with a wrong answer is expensive: strategy research, comparing several products",
+   "Walk me through meta research step by step",
+   "What's the best way to approach meta research for my project?"
   ],
   "keywords": [
-   "deep-research",
-   "run",
-   "disciplined",
-   "multi-source",
+   "meta-research",
+   "wrong",
+   "answer",
+   "expensive",
+   "strategy",
    "research",
-   "investigation",
-   "high-stakes",
-   "question",
-   "decision",
-   "fan-out"
+   "comparing",
+   "several",
+   "products",
+   "markets"
   ],
   "tip_source": "hand-written"
  },
